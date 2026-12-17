@@ -12,6 +12,19 @@ Version. Nach grüner CI auf `main` entstehen automatisch Tag `vX.Y.Z` und GitHu
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-12-17
+
+### Sicherheit
+
+- Die Bibliothek für Domain-Abfragen (dnspython) ist auf eine Version aktualisiert, die eine
+  bekannte Sicherheitslücke behebt.
+
+### Geändert
+
+- Technische Bausteine der Website sind aktualisiert: Basis-Images des Servers, die
+  Datenbank-Migrationen und mehrere Hilfsbibliotheken. Für Besucherinnen und Besucher ändert sich
+  nichts Sichtbares.
+
 ## [1.5.1] - 2026-10-30
 
 ### Geändert

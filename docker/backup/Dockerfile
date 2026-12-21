@@ -1,5 +1,5 @@
 # Backup sidecar: pg_dump (matching PostgreSQL major version) + restic → SFTP backup target.
-FROM postgres:16-alpine@sha256:0cefaabd882e42bcb2a2f3dc56d3ce4770560ba62fd7f197f1a2e008fd5731ab
+FROM postgres:16-alpine@sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93
 
 RUN apk add --no-cache restic openssh-client curl tzdata
 
